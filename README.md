@@ -10,6 +10,6 @@ Windows Server 2025 on VirtualBox, domain corp.local.
 - Set account lockout after 5 failed attempts
 
 ## Problem I fixed
-The password policy allowed empty-length passwords.
+The password policy allowed had no minimum password length.
 I updated the Default Domain Policy and verified
 it with `net accounts`.
